@@ -9,6 +9,7 @@ jobs:
   test:
     runs-on: ubuntu-latest
     strategy:
+      max-parallel: 1 # 串行执行：版本升级后两个 job 同时从 central 拉新依赖会被限流（HTTP 429），前一个 job 的 maven 缓存可供后一个复用
       matrix:
         java: [ 17, 21 ]
     steps:
