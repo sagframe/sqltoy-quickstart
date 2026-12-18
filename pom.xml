@@ -23,7 +23,7 @@
 		<mysql-connector-j.version>26.10.0</mysql-connector-j.version>
 		<byte-buddy.version>1.18.17</byte-buddy.version>
 		<embedded-redis.version>1.4.4</embedded-redis.version>
-		<quickvo-maven-plugin.version>2.0.7</quickvo-maven-plugin.version>
+		<quickvo-maven-plugin.version>2.0.8</quickvo-maven-plugin.version>
 	</properties>
 	<dependencies>
 		<!-- Lombok: used by entities and generated code -->
